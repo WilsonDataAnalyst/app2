@@ -55,7 +55,7 @@ class TodoLayout(BoxLayout):
 
         self.summary = Label(text="", size_hint=(1, None), height=30)
         self.add_widget(self.summary)
-        clear_btn = Button(text="Clear completed", size_hint=(1, None), height=44)
+        clear_btn = Button(text="Clear completed", size_hint=(1, None), height=44,background_normal="",background_color=(0.1,0.7,0.2,1))
         clear_btn.bind(on_press=self.clear_done)
         self.add_widget(clear_btn)
 
